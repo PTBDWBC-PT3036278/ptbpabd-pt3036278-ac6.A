@@ -1,3 +1,4 @@
+-- Aluno: Diego Francischette Blanco - PT3036278
 -- Questão 01 - Criar as contas de usuário
 
 CREATE USER User_A WITH PASSWORD = 'SenhaUsuario_A_123';
